@@ -19,5 +19,6 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./
-          server-dir: /
+          server-dir: /www.phantichnguonmo.somee.com/
           protocol: ftp
+          security: loose
